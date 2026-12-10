@@ -15,15 +15,18 @@
 
 from setuptools import setup
 
-setup(name="surface-distance",
-      version="0.1",
-      description=(
-          "Library containing utilities to compute performance metrics for "
-          "segmentation"),
-      long_description=open('README.md').read(),
-      long_description_content_type='text/markdown',
-      url="https://github.com/deepmind/surface-distance",
-      author="DeepMind",
-      license="Apache License, Version 2.0",
-      packages=["surface_distance"],
-      install_requires=["numpy", "scipy", "absl-py"])
+setup(
+    name="surface-distance",
+    version="0.1",
+    description=(
+        "Library containing utilities to compute performance metrics for "
+        "segmentation"
+    ),
+    long_description=open("README.md").read(),
+    long_description_content_type="text/markdown",
+    url="https://github.com/google-deepmind/surface-distance",
+    author="DeepMind",
+    license="Apache License, Version 2.0",
+    packages=["surface_distance"],
+    install_requires=["numpy", "scipy", "absl-py"],
+)
